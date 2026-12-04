@@ -1,3 +1,6 @@
+### 2.4.0: December 4th, 2026
+* Feature: the booking token is now sent to Aquos when the contact is created, so Aquos (and HubSpot, through the Aquos connection) can build the cancellation link
+
 ### 2.3.1: November 16th, 2026
 * Calendar: the day labels of the week list (e.g. "LUN 16") and the month labels are bigger and easier to read; the month is now shown in blue with a capital first letter
 * Fix: the selected day was unreadable (blue text on blue background) when it was also today's date
