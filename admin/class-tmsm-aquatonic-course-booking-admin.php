@@ -2710,6 +2710,7 @@ class Tmsm_Aquatonic_Course_Booking_Admin {
 				'nombre_participant' => (int) ( $booking['participants'] ?? 0 ),
 				'code_barre'         => $booking['barcode'] ?? '',
 				'beneficiaire'       => (bool) ( $booking['self'] ?? false ),
+				'token'              => $booking['token'] ?? '',
 			];
 
 			// Default status
